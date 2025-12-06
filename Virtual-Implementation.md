@@ -44,6 +44,7 @@ _**2-D Designs**_
 
 <img width="470" height="415" alt="image" src="https://github.com/user-attachments/assets/64071726-ab9f-4bb9-8cc9-2cc795f8d826" />
 
+<img width="522" height="512" alt="image" src="https://github.com/user-attachments/assets/be9970eb-f5ee-4f54-a981-17a6185ce5ab" />
 
 
 
@@ -57,6 +58,6 @@ _**Circuit Diagram**_
 
 
 
-Flow Chart
+_**Flow Chart**_
 
 ![generated-image (1)](https://github.com/user-attachments/assets/968e9eb7-ac14-4a31-a9b4-7e791b22a7e3)
