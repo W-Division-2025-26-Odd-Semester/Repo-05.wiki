@@ -1,4 +1,4 @@
-2-D Designs
+_**2-D Designs**_
 
 <img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/ef0b52c9-b621-4d56-b683-ac2b325909fe" />
 
@@ -20,6 +20,38 @@
 
 <img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/7b4d2c4b-202b-4c23-b509-b008c07b04b7" />
 
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/87db8f1e-4194-4b55-8369-5914b28b7ec2" />
+
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/3f4bdc5b-b862-4d2a-b0b7-3a51372c31f2" />
+
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/234ab4d9-6110-41fb-8f27-4c2b5fba64c2" />
+
+
+
+**___3-D Designs___**
+
+<img width="922" height="735" alt="image" src="https://github.com/user-attachments/assets/fec85c33-630d-4097-b7a6-5920d897cdef" />
+
+<img width="519" height="607" alt="image" src="https://github.com/user-attachments/assets/db18e1f4-8eb6-4d45-93cb-aa11ea695753" />
+
+<img width="267" height="326" alt="image" src="https://github.com/user-attachments/assets/59f3b4e0-da2f-4452-a9d0-54887172e34d" />
+
+<img width="1280" height="605" alt="image" src="https://github.com/user-attachments/assets/18370e50-15c9-4110-ba57-0e121f090172" />
+
+<img width="541" height="430" alt="image" src="https://github.com/user-attachments/assets/0e4b9883-0a3f-446f-9599-7030ab3d1e7f" />
+
+<img width="380" height="405" alt="image" src="https://github.com/user-attachments/assets/3e201e8e-0190-4809-86a3-b3a11b8167e9" />
+
+<img width="441" height="502" alt="image" src="https://github.com/user-attachments/assets/975258ad-26eb-46bb-bc41-a279cdd21c5e" />
+
+
+
+
+_**Circuit Diagram**_
+
+<img width="807" height="556" alt="image" src="https://github.com/user-attachments/assets/2496879b-6841-4854-861c-799f805fe2a3" />
+
+<img width="1280" height="605" alt="image" src="https://github.com/user-attachments/assets/18370e50-15c9-4110-ba57-0e121f090172" />
 
 
 
