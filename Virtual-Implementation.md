@@ -76,6 +76,8 @@ _**2-D Designs**_
 
 _**Circuit Diagram**_
 
+<img width="1280" height="719" alt="image" src="https://github.com/user-attachments/assets/010b8bbf-a3e8-4b39-b07a-e0962031c172" />
+
 
 <img width="1280" height="605" alt="image" src="https://github.com/user-attachments/assets/18370e50-15c9-4110-ba57-0e121f090172" />
 
