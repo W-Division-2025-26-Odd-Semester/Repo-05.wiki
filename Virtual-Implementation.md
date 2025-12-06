@@ -26,6 +26,9 @@ _**2-D Designs**_
 
 <img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/234ab4d9-6110-41fb-8f27-4c2b5fba64c2" />
 
+<img width="920" height="1143" alt="image" src="https://github.com/user-attachments/assets/52d5b391-aa3d-4c48-a829-fa7860bf3990" />
+
+
 
 
 **___3-D Designs___**
@@ -73,7 +76,6 @@ _**2-D Designs**_
 
 _**Circuit Diagram**_
 
-<img width="807" height="556" alt="image" src="https://github.com/user-attachments/assets/2496879b-6841-4854-861c-799f805fe2a3" />
 
 <img width="1280" height="605" alt="image" src="https://github.com/user-attachments/assets/18370e50-15c9-4110-ba57-0e121f090172" />
 
