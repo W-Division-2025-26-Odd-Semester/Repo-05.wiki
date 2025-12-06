@@ -1,6 +1,6 @@
 _**2-D Designs**_
 
-<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/ef0b52c9-b621-4d56-b683-ac2b325909fe" />
+<img width="500" height="1000" alt="image" src="https://github.com/user-attachments/assets/ef0b52c9-b621-4d56-b683-ac2b325909fe" />
 
 <img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/97499284-dd19-4e11-848a-fc967307ba95" />
 
