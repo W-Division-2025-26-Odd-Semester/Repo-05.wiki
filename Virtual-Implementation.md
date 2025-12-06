@@ -36,13 +36,14 @@ _**2-D Designs**_
 
 <img width="267" height="326" alt="image" src="https://github.com/user-attachments/assets/59f3b4e0-da2f-4452-a9d0-54887172e34d" />
 
-<img width="1280" height="605" alt="image" src="https://github.com/user-attachments/assets/18370e50-15c9-4110-ba57-0e121f090172" />
-
 <img width="541" height="430" alt="image" src="https://github.com/user-attachments/assets/0e4b9883-0a3f-446f-9599-7030ab3d1e7f" />
 
 <img width="380" height="405" alt="image" src="https://github.com/user-attachments/assets/3e201e8e-0190-4809-86a3-b3a11b8167e9" />
 
 <img width="441" height="502" alt="image" src="https://github.com/user-attachments/assets/975258ad-26eb-46bb-bc41-a279cdd21c5e" />
+
+
+
 
 
 
